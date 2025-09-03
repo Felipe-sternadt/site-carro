@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Site carro</title>
+    
+</head>
+<body>
+    <header class="head">
+        <div class="logo">
+            <img src="./img/esse.png" alt="logo">
+        </div>
+        <nav class="navbar"></nav>
+        <div class="list">
+            <a href="#home">Home</a>
+            <a href="#cars">Carros</a>
+            <a href="#contato">Contato</a>
+            <a href="#more">Mais</a>
+        </div>
+        <div class="icons">
+            <img width="35" height="35" src="https://img.icons8.com/ios-filled/50/ffffff/search--v2.png" alt="search--v2"/>
+            <img width="35" height="35" src="https://img.icons8.com/pulsar-line/48/ffffff/user.png" alt="user"/>
+            <img width="35" height="35" src="https://img.icons8.com/sf-regular-filled/48/ffffff/shopping-cart.png" alt="shopping-cart"/>   
+        </div>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="box">
+            <div class="item active">
+                <div class="product-img"> 
+                    <img src="./img/lambo1.png" alt="carro1">
+                </div>
+                <div class="content">
+                    <p class="product-tag">Novo Lançamento</p>
+                    <p class="product-name">Lamborghini aventador</p>
+                    <p class="product-description">Sinta a verdadeira essência da velocidade e do luxo com a Lamborghini Huracán Black Edition.
+                    Com seu design imponente e acabamento em preto absoluto, este superesportivo transmite exclusividade e elegância em cada detalhe.</p>
+                    <button class="btn">Saiba mais</button>
+                </div>
+            </div>
+              <div class="item">
+                <div class="product-img"> 
+                    <img src="./img/img2.png" alt="carro2">
+                </div>
+                <div class="content">
+                    <p class="product-tag">Super Carro</p>
+                    <p class="product-name">McLaren 720s</p>
+                    <p class="product-description">A McLaren 720S Black Edition combina o design futurista da marca com o impacto visual do acabamento em preto profundo.
+Sob o capô, um motor V8 biturbo de 4.0 litros entrega 720 cavalos de potência, permitindo alcançar os 100 km/h em apenas 2,8 segundos.
+Mais do que um superesportivo, é um símbolo de poder e exclusividade, perfeito para quem deseja dominar as pistas e as ruas com presença marcante e sofisticação.</p>
+                    <button class="btn">Saiba mais</button>
+                </div>
+            </div>
+              
+            <div class="item">
+                <div class="product-img small-img"> 
+                    <img src="./img/img3.png" alt="carro3">
+                </div>
+                <div class="content">
+                    <p class="product-tag">Elegância e Velocidade</p>
+                    <p class="product-name">McLaren 720s</p>
+                    <p class="product-description">A McLaren 720S White Edition traz o equilíbrio entre performance extrema e um visual de tirar o fôlego.
+                        O branco brilhante destaca suas linhas aerodinâmicas e reforça a identidade ousada da McLaren, enquanto o motor V8 biturbo garante aceleração brutal e máxima precisão ao dirigir.
+                        Combinando luxo minimalista no interior com tecnologia avançada, a 720S branca é feita para quem busca performance sem abrir mão da elegância atemporal.</p>
+                    <button class="btn">Saiba mais</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arrows">
+            <button class="arrow-btn" id="prev"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                    fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                    <path
+                        d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+                </svg></button>
+            <button class="arrow-btn" id="next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                    fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                    <path
+                        d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                </svg></button>
+
+        </div>
+        <div class="indicators">
+            <div class="numbers">01</div>
+            <div class="dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+
+        </div>
+
+    </main>
+</body>
+<script src="./script.js"></script>
+</html>
